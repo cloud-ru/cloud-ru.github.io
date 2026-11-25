@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T16:52:55Z",
+  "updated_at": "2026-11-25T16:41:15Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -189,7 +189,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-11-23T17:11:29Z",
+      "updated_at": "2026-11-24T16:52:56Z",
       "topics": []
     },
     {
@@ -478,7 +478,7 @@
       "license": "Apache-2.0",
       "stars": 6,
       "forks": 2,
-      "updated_at": "2026-11-18T11:48:51Z",
+      "updated_at": "2026-11-25T16:17:18Z",
       "topics": []
     },
     {
@@ -511,7 +511,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "updated_at": "2026-11-21T14:43:50Z",
+      "updated_at": "2026-11-25T15:23:02Z",
       "topics": []
     },
     {
@@ -522,7 +522,7 @@
       "license": "Apache-2.0",
       "stars": 3,
       "forks": 0,
-      "updated_at": "2026-11-24T16:22:46Z",
+      "updated_at": "2026-11-25T12:58:50Z",
       "topics": []
     },
     {
@@ -610,7 +610,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-11-24T11:46:53Z",
+      "updated_at": "2026-11-25T11:00:43Z",
       "topics": []
     }
   ]
