@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T15:59:39Z",
+  "updated_at": "2026-11-28T14:56:45Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -160,6 +160,17 @@
       "topics": []
     },
     {
+      "name": "evo-cmcp",
+      "url": "https://github.com/cloud-ru/evo-cmcp",
+      "description": "Один инструмент управления облаком Evolution и для человека, и для AI-агента",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "forks": 0,
+      "updated_at": "2026-11-28T13:15:42Z",
+      "topics": []
+    },
+    {
       "name": "evo-paas-services-social-network-webinars",
       "url": "https://github.com/cloud-ru/evo-paas-services-social-network-webinars",
       "description": null,
@@ -189,7 +200,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-11-26T16:15:22Z",
+      "updated_at": "2026-11-27T15:59:40Z",
       "topics": []
     },
     {
@@ -212,17 +223,6 @@
       "stars": 1,
       "forks": 0,
       "updated_at": "2026-09-18T08:47:11Z",
-      "topics": []
-    },
-    {
-      "name": "evo-cmcp",
-      "url": "https://github.com/cloud-ru/evo-cmcp",
-      "description": "Один инструмент управления облаком Evolution и для человека, и для AI-агента",
-      "language": "Go",
-      "license": "Apache-2.0",
-      "stars": 1,
-      "forks": 0,
-      "updated_at": "2026-11-24T07:41:41Z",
       "topics": []
     },
     {
@@ -511,7 +511,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "updated_at": "2026-11-26T16:38:16Z",
+      "updated_at": "2026-11-28T14:47:11Z",
       "topics": []
     },
     {
@@ -522,7 +522,7 @@
       "license": "Apache-2.0",
       "stars": 3,
       "forks": 0,
-      "updated_at": "2026-11-27T12:52:39Z",
+      "updated_at": "2026-11-27T18:04:27Z",
       "topics": []
     },
     {
