@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:04:55Z",
+  "updated_at": "2026-12-04T14:13:31Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -9,7 +9,7 @@
       "license": "MIT",
       "stars": 28,
       "forks": 6,
-      "updated_at": "2026-12-02T13:11:36Z",
+      "updated_at": "2026-12-04T12:27:13Z",
       "topics": []
     },
     {
@@ -200,7 +200,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-02T00:59:44Z",
+      "updated_at": "2026-12-03T06:04:55Z",
       "topics": []
     },
     {
@@ -401,7 +401,7 @@
       "description": "Прозрачный обратный прокси между вашими клиентами и LLM-провайдером: убирает чувствительные данные из запросов к модели и восстанавливает их в ответах.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 230,
+      "stars": 231,
       "forks": 41,
       "updated_at": "2026-09-07T14:26:26Z",
       "topics": []
@@ -424,7 +424,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 54,
-      "forks": 12,
+      "forks": 11,
       "updated_at": "2026-12-01T11:02:01Z",
       "topics": [
         "ai",
@@ -445,7 +445,7 @@
       "license": "Apache-2.0",
       "stars": 30,
       "forks": 2,
-      "updated_at": "2026-11-26T08:23:36Z",
+      "updated_at": "2026-12-03T08:20:34Z",
       "topics": []
     },
     {
@@ -456,7 +456,7 @@
       "license": "Apache-2.0",
       "stars": 24,
       "forks": 3,
-      "updated_at": "2026-11-16T07:46:21Z",
+      "updated_at": "2026-12-03T06:10:53Z",
       "topics": []
     },
     {
@@ -511,7 +511,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "updated_at": "2026-12-02T21:34:10Z",
+      "updated_at": "2026-12-04T14:01:04Z",
       "topics": []
     },
     {
@@ -588,7 +588,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 1,
-      "updated_at": "2026-11-30T10:03:23Z",
+      "updated_at": "2026-12-04T12:56:11Z",
       "topics": []
     },
     {
@@ -610,7 +610,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-02T21:31:35Z",
+      "updated_at": "2026-12-04T13:33:47Z",
       "topics": []
     }
   ]
