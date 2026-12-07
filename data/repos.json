@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:05:55Z",
+  "updated_at": "2026-12-07T18:15:35Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -200,7 +200,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-05T15:05:24Z",
+      "updated_at": "2026-12-06T15:05:56Z",
       "topics": []
     },
     {
@@ -401,7 +401,7 @@
       "description": "Прозрачный обратный прокси между вашими клиентами и LLM-провайдером: убирает чувствительные данные из запросов к модели и восстанавливает их в ответах.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 231,
+      "stars": 233,
       "forks": 41,
       "updated_at": "2026-09-07T14:26:26Z",
       "topics": []
@@ -445,7 +445,7 @@
       "license": "Apache-2.0",
       "stars": 30,
       "forks": 2,
-      "updated_at": "2026-12-04T16:03:49Z",
+      "updated_at": "2026-12-07T05:33:57Z",
       "topics": []
     },
     {
@@ -511,7 +511,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "updated_at": "2026-12-05T12:33:44Z",
+      "updated_at": "2026-12-07T14:25:32Z",
       "topics": []
     },
     {
@@ -522,7 +522,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "updated_at": "2026-12-05T14:48:43Z",
+      "updated_at": "2026-12-07T08:54:18Z",
       "topics": []
     },
     {
@@ -588,7 +588,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 1,
-      "updated_at": "2026-12-04T12:56:11Z",
+      "updated_at": "2026-12-07T08:07:55Z",
       "topics": []
     },
     {
@@ -610,7 +610,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-05T12:41:17Z",
+      "updated_at": "2026-12-07T13:04:06Z",
       "topics": []
     }
   ]
