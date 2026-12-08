@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:15:35Z",
+  "updated_at": "2026-12-08T17:33:46Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -200,7 +200,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-06T15:05:56Z",
+      "updated_at": "2026-12-07T18:15:37Z",
       "topics": []
     },
     {
@@ -401,8 +401,8 @@
       "description": "Прозрачный обратный прокси между вашими клиентами и LLM-провайдером: убирает чувствительные данные из запросов к модели и восстанавливает их в ответах.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 233,
-      "forks": 41,
+      "stars": 235,
+      "forks": 42,
       "updated_at": "2026-09-07T14:26:26Z",
       "topics": []
     },
@@ -425,7 +425,7 @@
       "license": "MIT",
       "stars": 54,
       "forks": 12,
-      "updated_at": "2026-12-01T11:02:01Z",
+      "updated_at": "2026-12-08T17:29:13Z",
       "topics": [
         "ai",
         "claude",
@@ -511,7 +511,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "updated_at": "2026-12-07T14:25:32Z",
+      "updated_at": "2026-12-08T14:53:18Z",
       "topics": []
     },
     {
@@ -526,6 +526,25 @@
       "topics": []
     },
     {
+      "name": "portograph",
+      "url": "https://github.com/cloud-ru-tech/portograph",
+      "description": "YAML in, a laid-out diagram (SVG) out: nodes with ports, grouped into tiers, links routed per region.",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "forks": 0,
+      "updated_at": "2026-12-08T13:42:15Z",
+      "topics": [
+        "cli",
+        "diagram",
+        "drawio",
+        "graph-layout",
+        "network-diagram",
+        "svg",
+        "yaml"
+      ]
+    },
+    {
       "name": "cloud-ru-hr-tech-lab",
       "url": "https://github.com/cloud-ru-tech/cloud-ru-hr-tech-lab",
       "description": null,
@@ -534,6 +553,17 @@
       "stars": 1,
       "forks": 0,
       "updated_at": "2026-10-16T20:01:39Z",
+      "topics": []
+    },
+    {
+      "name": "grafana-drawiomap-panel",
+      "url": "https://github.com/cloud-ru-tech/grafana-drawiomap-panel",
+      "description": "Grafana panel plugin: a draw.io diagram as a network weathermap",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 1,
+      "forks": 0,
+      "updated_at": "2026-12-08T14:27:40Z",
       "topics": []
     },
     {
@@ -588,7 +618,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 1,
-      "updated_at": "2026-12-07T08:07:55Z",
+      "updated_at": "2026-12-08T07:38:18Z",
       "topics": []
     },
     {
@@ -610,7 +640,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-07T13:04:06Z",
+      "updated_at": "2026-12-08T14:44:19Z",
       "topics": []
     }
   ]
