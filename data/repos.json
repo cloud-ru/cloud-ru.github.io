@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:52:21Z",
+  "updated_at": "2026-12-11T22:48:40Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -20,7 +20,7 @@
       "license": "MIT",
       "stars": 14,
       "forks": 8,
-      "updated_at": "2026-12-10T14:23:48Z",
+      "updated_at": "2026-12-11T11:27:00Z",
       "topics": []
     },
     {
@@ -200,7 +200,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-09T19:52:06Z",
+      "updated_at": "2026-12-10T21:52:23Z",
       "topics": []
     },
     {
@@ -445,7 +445,7 @@
       "license": "Apache-2.0",
       "stars": 30,
       "forks": 2,
-      "updated_at": "2026-12-10T08:19:50Z",
+      "updated_at": "2026-12-11T12:51:07Z",
       "topics": []
     },
     {
@@ -454,7 +454,7 @@
       "description": null,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 24,
+      "stars": 25,
       "forks": 3,
       "updated_at": "2026-12-03T06:10:53Z",
       "topics": []
@@ -511,7 +511,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 1,
-      "updated_at": "2026-12-10T14:32:42Z",
+      "updated_at": "2026-12-11T14:51:09Z",
       "topics": []
     },
     {
@@ -618,7 +618,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 1,
-      "updated_at": "2026-12-10T11:39:50Z",
+      "updated_at": "2026-12-11T17:45:16Z",
       "topics": []
     },
     {
@@ -640,7 +640,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-10T15:17:19Z",
+      "updated_at": "2026-12-11T15:30:12Z",
       "topics": []
     }
   ]
