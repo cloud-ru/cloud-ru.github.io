@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:48:40Z",
+  "updated_at": "2026-12-13T20:47:52Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -20,7 +20,7 @@
       "license": "MIT",
       "stars": 14,
       "forks": 8,
-      "updated_at": "2026-12-11T11:27:00Z",
+      "updated_at": "2026-12-13T18:49:20Z",
       "topics": []
     },
     {
@@ -118,13 +118,32 @@
     {
       "name": "evo-cmcp",
       "url": "https://github.com/cloud-ru/evo-cmcp",
-      "description": "Один инструмент управления облаком Evolution и для человека, и для AI-агента",
+      "description": "Evolution CMCP — CLI и MCP-сервер для управления облачной инфраструктурой Cloud.ru. Более 170 инструментов для работы с виртуальными машинами, сетями, Kubernetes, базами данных и хранилищами. Поддержка Claude Code, Cursor, Codex и Gemini CLI.",
       "language": "Go",
       "license": "Apache-2.0",
       "stars": 5,
       "forks": 1,
-      "updated_at": "2026-11-28T13:15:42Z",
-      "topics": []
+      "updated_at": "2026-12-13T12:39:37Z",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "ai-tools",
+        "claude-code",
+        "cli",
+        "cloud",
+        "cloud-computing",
+        "cloud-infrastructure",
+        "cloudru",
+        "codex",
+        "cursor",
+        "devops",
+        "gemini-cli",
+        "golang",
+        "kubernetes",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ]
     },
     {
       "name": "evolution-devservices-cli",
@@ -200,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-10T21:52:23Z",
+      "updated_at": "2026-12-11T22:48:41Z",
       "topics": []
     },
     {
@@ -401,7 +420,7 @@
       "description": "Прозрачный обратный прокси между вашими клиентами и LLM-провайдером: убирает чувствительные данные из запросов к модели и восстанавливает их в ответах.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 237,
+      "stars": 239,
       "forks": 42,
       "updated_at": "2026-09-07T14:26:26Z",
       "topics": []
@@ -445,7 +464,7 @@
       "license": "Apache-2.0",
       "stars": 30,
       "forks": 2,
-      "updated_at": "2026-12-11T12:51:07Z",
+      "updated_at": "2026-12-13T15:32:53Z",
       "topics": []
     },
     {
@@ -522,7 +541,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "updated_at": "2026-12-07T08:54:18Z",
+      "updated_at": "2026-12-12T14:40:48Z",
       "topics": []
     },
     {
@@ -533,7 +552,7 @@
       "license": "Apache-2.0",
       "stars": 2,
       "forks": 0,
-      "updated_at": "2026-12-09T15:34:03Z",
+      "updated_at": "2026-12-13T20:41:56Z",
       "topics": [
         "cli",
         "diagram",
