@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:50:14Z",
+  "updated_at": "2026-12-16T16:37:51Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -219,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-13T20:47:53Z",
+      "updated_at": "2026-12-16T01:50:15Z",
       "topics": []
     },
     {
@@ -420,7 +420,7 @@
       "description": "Прозрачный обратный прокси между вашими клиентами и LLM-провайдером: убирает чувствительные данные из запросов к модели и восстанавливает их в ответах.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 243,
+      "stars": 246,
       "forks": 42,
       "updated_at": "2026-09-07T14:26:26Z",
       "topics": []
@@ -431,7 +431,7 @@
       "description": null,
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 59,
+      "stars": 60,
       "forks": 5,
       "updated_at": "2026-08-24T09:23:49Z",
       "topics": []
@@ -442,7 +442,7 @@
       "description": "MCP server for Mattermost — let Claude, Cursor, and other AI assistants work with channels, messages, and files",
       "language": "Python",
       "license": "MIT",
-      "stars": 54,
+      "stars": 56,
       "forks": 12,
       "updated_at": "2026-12-08T17:48:39Z",
       "topics": [
@@ -530,7 +530,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 1,
-      "updated_at": "2026-12-15T14:08:38Z",
+      "updated_at": "2026-12-16T15:19:46Z",
       "topics": []
     },
     {
@@ -552,7 +552,7 @@
       "license": "Apache-2.0",
       "stars": 2,
       "forks": 0,
-      "updated_at": "2026-12-15T21:40:39Z",
+      "updated_at": "2026-12-16T06:13:21Z",
       "topics": [
         "cli",
         "diagram",
@@ -582,7 +582,7 @@
       "license": "Apache-2.0",
       "stars": 1,
       "forks": 1,
-      "updated_at": "2026-12-15T20:22:02Z",
+      "updated_at": "2026-12-16T16:15:06Z",
       "topics": []
     },
     {
@@ -648,7 +648,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-14T13:40:58Z",
+      "updated_at": "2026-12-16T11:13:44Z",
       "topics": []
     },
     {
@@ -659,7 +659,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-15T14:50:00Z",
+      "updated_at": "2026-12-16T11:22:58Z",
       "topics": []
     },
     {
@@ -669,7 +669,7 @@
       "language": null,
       "license": null,
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "updated_at": "2026-12-15T13:07:40Z",
       "topics": []
     }
