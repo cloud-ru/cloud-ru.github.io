@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:47:52Z",
+  "updated_at": "2026-12-16T01:50:14Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -20,7 +20,7 @@
       "license": "MIT",
       "stars": 14,
       "forks": 8,
-      "updated_at": "2026-12-13T18:49:20Z",
+      "updated_at": "2026-12-14T18:35:27Z",
       "topics": []
     },
     {
@@ -53,7 +53,7 @@
       "license": "Apache-2.0",
       "stars": 8,
       "forks": 0,
-      "updated_at": "2026-12-08T17:34:30Z",
+      "updated_at": "2026-12-15T17:35:03Z",
       "topics": []
     },
     {
@@ -219,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-11T22:48:41Z",
+      "updated_at": "2026-12-13T20:47:53Z",
       "topics": []
     },
     {
@@ -420,7 +420,7 @@
       "description": "Прозрачный обратный прокси между вашими клиентами и LLM-провайдером: убирает чувствительные данные из запросов к модели и восстанавливает их в ответах.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 239,
+      "stars": 243,
       "forks": 42,
       "updated_at": "2026-09-07T14:26:26Z",
       "topics": []
@@ -464,7 +464,7 @@
       "license": "Apache-2.0",
       "stars": 30,
       "forks": 2,
-      "updated_at": "2026-12-13T15:32:53Z",
+      "updated_at": "2026-12-14T22:57:31Z",
       "topics": []
     },
     {
@@ -530,7 +530,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 1,
-      "updated_at": "2026-12-11T14:51:09Z",
+      "updated_at": "2026-12-15T14:08:38Z",
       "topics": []
     },
     {
@@ -552,7 +552,7 @@
       "license": "Apache-2.0",
       "stars": 2,
       "forks": 0,
-      "updated_at": "2026-12-13T20:41:56Z",
+      "updated_at": "2026-12-15T21:40:39Z",
       "topics": [
         "cli",
         "diagram",
@@ -581,8 +581,8 @@
       "language": "TypeScript",
       "license": "Apache-2.0",
       "stars": 1,
-      "forks": 0,
-      "updated_at": "2026-12-08T14:27:40Z",
+      "forks": 1,
+      "updated_at": "2026-12-15T20:22:02Z",
       "topics": []
     },
     {
@@ -644,11 +644,11 @@
       "name": "gigaid-sdk",
       "url": "https://github.com/cloud-ru-tech/gigaid-sdk",
       "description": null,
-      "language": null,
-      "license": null,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-08-03T13:57:24Z",
+      "updated_at": "2026-12-14T13:40:58Z",
       "topics": []
     },
     {
@@ -659,7 +659,18 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-11T15:30:12Z",
+      "updated_at": "2026-12-15T14:50:00Z",
+      "topics": []
+    },
+    {
+      "name": "cli-tools",
+      "url": "https://github.com/cloud-ru-tech/cli-tools",
+      "description": "Общие утилиты, поставляющиеся через npm/npx",
+      "language": null,
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-12-15T13:07:40Z",
       "topics": []
     }
   ]
