@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:37:51Z",
+  "updated_at": "2026-12-19T11:24:11Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -51,9 +51,9 @@
       "description": null,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 8,
+      "stars": 9,
       "forks": 0,
-      "updated_at": "2026-12-15T17:35:03Z",
+      "updated_at": "2026-12-17T09:55:07Z",
       "topics": []
     },
     {
@@ -164,7 +164,7 @@
       "license": "MIT",
       "stars": 3,
       "forks": 0,
-      "updated_at": "2026-10-27T11:30:06Z",
+      "updated_at": "2026-12-16T22:09:52Z",
       "topics": []
     },
     {
@@ -219,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-16T01:50:15Z",
+      "updated_at": "2026-12-16T16:37:52Z",
       "topics": []
     },
     {
@@ -420,9 +420,9 @@
       "description": "Прозрачный обратный прокси между вашими клиентами и LLM-провайдером: убирает чувствительные данные из запросов к модели и восстанавливает их в ответах.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 246,
-      "forks": 42,
-      "updated_at": "2026-09-07T14:26:26Z",
+      "stars": 247,
+      "forks": 43,
+      "updated_at": "2026-12-16T19:39:37Z",
       "topics": []
     },
     {
@@ -464,7 +464,7 @@
       "license": "Apache-2.0",
       "stars": 30,
       "forks": 2,
-      "updated_at": "2026-12-14T22:57:31Z",
+      "updated_at": "2026-12-18T14:33:34Z",
       "topics": []
     },
     {
@@ -497,7 +497,7 @@
       "license": "Apache-2.0",
       "stars": 6,
       "forks": 1,
-      "updated_at": "2026-11-25T18:04:45Z",
+      "updated_at": "2026-12-17T07:19:59Z",
       "topics": []
     },
     {
@@ -530,7 +530,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 1,
-      "updated_at": "2026-12-16T15:19:46Z",
+      "updated_at": "2026-12-18T11:37:28Z",
       "topics": []
     },
     {
@@ -550,9 +550,9 @@
       "description": "YAML in, a laid-out diagram (SVG) out: nodes with ports, grouped into tiers, links routed per region.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
-      "updated_at": "2026-12-16T06:13:21Z",
+      "updated_at": "2026-12-19T10:47:02Z",
       "topics": [
         "cli",
         "diagram",
@@ -637,7 +637,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 1,
-      "updated_at": "2026-12-11T17:45:16Z",
+      "updated_at": "2026-12-18T07:22:51Z",
       "topics": []
     },
     {
@@ -659,7 +659,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-16T11:22:58Z",
+      "updated_at": "2026-12-18T11:34:16Z",
       "topics": []
     },
     {
