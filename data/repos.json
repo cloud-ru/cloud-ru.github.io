@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:18:53Z",
+  "updated_at": "2026-12-27T12:33:20Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -79,6 +79,36 @@
       "topics": []
     },
     {
+      "name": "evo-cmcp",
+      "url": "https://github.com/cloud-ru/evo-cmcp",
+      "description": "Evolution CMCP — CLI и MCP-сервер для управления облачной инфраструктурой Cloud.ru. Более 170 инструментов для работы с виртуальными машинами, сетями, Kubernetes, базами данных и хранилищами. Поддержка Claude Code, Cursor, Codex и Gemini CLI.",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "stars": 7,
+      "forks": 1,
+      "updated_at": "2026-12-22T16:03:25Z",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "ai-tools",
+        "claude-code",
+        "cli",
+        "cloud",
+        "cloud-computing",
+        "cloud-infrastructure",
+        "cloudru",
+        "codex",
+        "cursor",
+        "devops",
+        "gemini-cli",
+        "golang",
+        "kubernetes",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ]
+    },
+    {
       "name": "evolution-openai-python",
       "url": "https://github.com/cloud-ru/evolution-openai-python",
       "description": "Evolution Python library for the OpenAI API",
@@ -114,36 +144,6 @@
       "forks": 3,
       "updated_at": "2025-09-25T08:25:00Z",
       "topics": []
-    },
-    {
-      "name": "evo-cmcp",
-      "url": "https://github.com/cloud-ru/evo-cmcp",
-      "description": "Evolution CMCP — CLI и MCP-сервер для управления облачной инфраструктурой Cloud.ru. Более 170 инструментов для работы с виртуальными машинами, сетями, Kubernetes, базами данных и хранилищами. Поддержка Claude Code, Cursor, Codex и Gemini CLI.",
-      "language": "Go",
-      "license": "Apache-2.0",
-      "stars": 5,
-      "forks": 1,
-      "updated_at": "2026-12-22T16:03:25Z",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "ai-tools",
-        "claude-code",
-        "cli",
-        "cloud",
-        "cloud-computing",
-        "cloud-infrastructure",
-        "cloudru",
-        "codex",
-        "cursor",
-        "devops",
-        "gemini-cli",
-        "golang",
-        "kubernetes",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol"
-      ]
     },
     {
       "name": "evolution-devservices-cli",
@@ -219,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-25T12:57:50Z",
+      "updated_at": "2026-12-26T12:18:54Z",
       "topics": []
     },
     {
@@ -541,7 +541,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "updated_at": "2026-12-24T17:37:23Z",
+      "updated_at": "2026-12-26T14:44:48Z",
       "topics": []
     },
     {
@@ -552,7 +552,7 @@
       "license": "Apache-2.0",
       "stars": 3,
       "forks": 0,
-      "updated_at": "2026-12-25T18:07:42Z",
+      "updated_at": "2026-12-27T12:19:48Z",
       "topics": [
         "cli",
         "diagram",
