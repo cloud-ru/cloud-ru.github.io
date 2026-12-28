@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:33:20Z",
+  "updated_at": "2026-12-28T15:26:19Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -57,34 +57,12 @@
       "topics": []
     },
     {
-      "name": "mcp-servers",
-      "url": "https://github.com/cloud-ru/mcp-servers",
-      "description": null,
-      "language": "Python",
-      "license": "MIT",
-      "stars": 7,
-      "forks": 3,
-      "updated_at": "2025-06-25T01:59:50Z",
-      "topics": []
-    },
-    {
-      "name": "evo-aifactory-skills",
-      "url": "https://github.com/cloud-ru/evo-aifactory-skills",
-      "description": "Универсальные скиллы для работы с сервисами Cloud.ru из любого AI-агента для разработки.",
-      "language": "Python",
-      "license": "NOASSERTION",
-      "stars": 7,
-      "forks": 1,
-      "updated_at": "2026-04-22T12:48:48Z",
-      "topics": []
-    },
-    {
       "name": "evo-cmcp",
       "url": "https://github.com/cloud-ru/evo-cmcp",
       "description": "Evolution CMCP — CLI и MCP-сервер для управления облачной инфраструктурой Cloud.ru. Более 170 инструментов для работы с виртуальными машинами, сетями, Kubernetes, базами данных и хранилищами. Поддержка Claude Code, Cursor, Codex и Gemini CLI.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 7,
+      "stars": 8,
       "forks": 1,
       "updated_at": "2026-12-22T16:03:25Z",
       "topics": [
@@ -107,6 +85,28 @@
         "mcp-server",
         "model-context-protocol"
       ]
+    },
+    {
+      "name": "mcp-servers",
+      "url": "https://github.com/cloud-ru/mcp-servers",
+      "description": null,
+      "language": "Python",
+      "license": "MIT",
+      "stars": 7,
+      "forks": 3,
+      "updated_at": "2025-06-25T01:59:50Z",
+      "topics": []
+    },
+    {
+      "name": "evo-aifactory-skills",
+      "url": "https://github.com/cloud-ru/evo-aifactory-skills",
+      "description": "Универсальные скиллы для работы с сервисами Cloud.ru из любого AI-агента для разработки.",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "stars": 7,
+      "forks": 1,
+      "updated_at": "2026-04-22T12:48:48Z",
+      "topics": []
     },
     {
       "name": "evolution-openai-python",
@@ -219,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-26T12:18:54Z",
+      "updated_at": "2026-12-27T12:33:21Z",
       "topics": []
     },
     {
@@ -552,7 +552,7 @@
       "license": "Apache-2.0",
       "stars": 3,
       "forks": 0,
-      "updated_at": "2026-12-27T12:19:48Z",
+      "updated_at": "2026-12-28T06:46:34Z",
       "topics": [
         "cli",
         "diagram",
