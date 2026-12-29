@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:26:19Z",
+  "updated_at": "2026-12-29T14:26:45Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -59,12 +59,12 @@
     {
       "name": "evo-cmcp",
       "url": "https://github.com/cloud-ru/evo-cmcp",
-      "description": "Evolution CMCP — CLI и MCP-сервер для управления облачной инфраструктурой Cloud.ru. Более 170 инструментов для работы с виртуальными машинами, сетями, Kubernetes, базами данных и хранилищами. Поддержка Claude Code, Cursor, Codex и Gemini CLI.",
+      "description": "Evolution CMCP — консольная утилита и MCP-сервер для управления облачной инфраструктурой Cloud.ru. Более 170 инструментов для работы с виртуальными машинами, сетями, Kubernetes, базами данных и хранилищами. Поддержка Claude Code, Cursor, Codex и Gemini CLI.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 8,
+      "stars": 9,
       "forks": 1,
-      "updated_at": "2026-12-22T16:03:25Z",
+      "updated_at": "2026-12-29T10:16:17Z",
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -219,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-27T12:33:21Z",
+      "updated_at": "2026-12-28T15:26:20Z",
       "topics": []
     },
     {
@@ -530,7 +530,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 1,
-      "updated_at": "2026-12-25T17:08:13Z",
+      "updated_at": "2026-12-29T11:16:42Z",
       "topics": []
     },
     {
@@ -552,7 +552,7 @@
       "license": "Apache-2.0",
       "stars": 3,
       "forks": 0,
-      "updated_at": "2026-12-28T06:46:34Z",
+      "updated_at": "2026-12-29T08:37:55Z",
       "topics": [
         "cli",
         "diagram",
@@ -659,7 +659,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-25T17:52:08Z",
+      "updated_at": "2026-12-29T11:16:20Z",
       "topics": []
     },
     {
