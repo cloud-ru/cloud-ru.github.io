@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:26:45Z",
+  "updated_at": "2026-12-30T13:34:06Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -219,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-28T15:26:20Z",
+      "updated_at": "2026-12-29T14:26:47Z",
       "topics": []
     },
     {
@@ -420,7 +420,7 @@
       "description": "Прозрачный обратный прокси между вашими клиентами и LLM-провайдером: убирает чувствительные данные из запросов к модели и восстанавливает их в ответах.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 247,
+      "stars": 248,
       "forks": 43,
       "updated_at": "2026-12-21T14:26:14Z",
       "topics": []
@@ -530,7 +530,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 1,
-      "updated_at": "2026-12-29T11:16:42Z",
+      "updated_at": "2026-12-30T12:02:41Z",
       "topics": []
     },
     {
@@ -659,7 +659,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "updated_at": "2026-12-29T11:16:20Z",
+      "updated_at": "2026-12-30T12:06:21Z",
       "topics": []
     },
     {
