@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:48:41Z",
+  "updated_at": "2027-01-01T14:24:12Z",
   "cloud-ru": [
     {
       "name": "evo-terraform",
@@ -64,7 +64,7 @@
       "license": "Apache-2.0",
       "stars": 9,
       "forks": 1,
-      "updated_at": "2026-12-30T14:18:32Z",
+      "updated_at": "2027-01-01T06:41:24Z",
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -219,7 +219,7 @@
       "license": null,
       "stars": 1,
       "forks": 0,
-      "updated_at": "2026-12-30T13:34:07Z",
+      "updated_at": "2026-12-31T13:48:42Z",
       "topics": []
     },
     {
@@ -443,8 +443,8 @@
       "language": "Python",
       "license": "MIT",
       "stars": 56,
-      "forks": 12,
-      "updated_at": "2026-12-08T17:48:39Z",
+      "forks": 13,
+      "updated_at": "2027-01-01T10:58:50Z",
       "topics": [
         "ai",
         "claude",
@@ -464,7 +464,7 @@
       "license": "Apache-2.0",
       "stars": 30,
       "forks": 2,
-      "updated_at": "2026-12-31T08:21:09Z",
+      "updated_at": "2026-12-31T14:16:56Z",
       "topics": []
     },
     {
